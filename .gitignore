@@ -4,3 +4,5 @@ jobs_all.csv
 .env
 __pycache__/
 .ipynb_checkpoints/
+data/jobs_clean.csv
+data/skills_long.csv

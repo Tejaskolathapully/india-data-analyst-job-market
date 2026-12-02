@@ -6,3 +6,5 @@ __pycache__/
 .ipynb_checkpoints/
 data/jobs_clean.csv
 data/skills_long.csv
+*.twbx
+*.twbr
